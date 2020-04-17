@@ -1,1 +1,1 @@
-Welcome to the Protocolos de análises químicas wiki NQualiAr! Aqui estão descritos os protocolos empregados para análises químicas de amostras nos estudos de poluição do Núcleo de Estudos da Qualidade do Ar da Universidade Federal do Espírito Santo.
+Welcome to the Protocolos de análises fisico-químicas wiki NQualiAr! Aqui estão descritos os protocolos empregados para análises químicas de amostras nos estudos de poluição do Núcleo de Estudos da Qualidade do Ar da Universidade Federal do Espírito Santo.
