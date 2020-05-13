@@ -4,23 +4,41 @@ A análise da concentração de dióxido de nitrogênio de forma passiva será r
 
 # Sumário
 1. Como proceder com a amostra
+
 2. Materiais, vidrarias, reagentes e equipamentos utilizados
+
 3. Lavagem da vidraria
+
 4. Preparo dos reagentes
-4.1 Solução de Sulfanilamida
-4.2 Solução de Dicloridrato de N-Naftil-etilenodiamida
-4.3 Reagente de Produção de Cor
+
+4.1. Solução de Sulfanilamida
+
+4.2. Solução de Dicloridrato de N-Naftil-etilenodiamida
+
+4.3. Reagente de Produção de Cor
+
 4.4 Solução Estoque Padrão de Nitrito
-4.5 Solução Padrão de Trabalho de Nitrito
+
+4.5. Solução Padrão de Trabalho de Nitrito
+
 5. Operação dos equipamentos
+
 6. Procedimento analítico
+
 6.1 Extração e Análise 
+
 6.2 Solução Padrão
-6.3 Orientações Gerais de Análise
+
+6.3. Orientações Gerais de Análise
+
 7. Processamento dos dados obtidos
-7.1 Preparo da curva padrão
-7.2 Cálculo dos dados de concentração
-7.3 Cálculo NO2
+
+7.1. Preparo da curva padrão
+
+7.2. Cálculo dos dados de concentração
+
+7.3. Cálculo NO2
+
 7.4 Cálculo dos coeficientes de conversão de concentração para NO e NO2
 
 # 1.	Como proceder com a amostra
@@ -38,7 +56,7 @@ A amostra coletada deve ser mantida em temperatura ambiente até o momento da an
 - Água deionizada
 - Balança analítica
 - Espectrofotômetro
-- Kim Wipes®
+- KimWipes®
 
 # 3.	Lavagem da vidraria
 Toda a vidraria utilizada deve ser lavada posteriormente com solução de detergente do tipo Extran® MA 02 Neutro, em regime de molho. Após 48h de molho, a vidraria deve ser enxaguada com água corrente e, em seguida, com água deionizada. Após lavagem, a vidraria deverá ser mantida em recipiente ou espaço fechado, sem circulação de ar. 
