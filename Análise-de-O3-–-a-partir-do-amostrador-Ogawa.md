@@ -2,11 +2,17 @@
 
 # Sumário
 1. Materiais, reagentes, vidraria e equipamentos utilizados
+
 2. Lavagem da vidraria antes e depois da análise
+
 3. Preparo das soluções a serem utilizadas
+
 3.1 Solução supressora de ânions
+
 3.2 Solução de eluição (eluente)
+
 4. Calibração do Cromatógrafo para análise de O3
+
 5. Como proceder a análise da amostra - a partir do amostrador Ogawa
 
 # 1. Materiais, reagentes, vidraria, equipamentos utilizados
