@@ -67,20 +67,20 @@
 * Ligar o computador
 * Ligar equipamento apertando o botão que está na parte de atrás do equipamento;
 
-Foto CI1
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ci1.jpg) 
 
 * Ligar o injetor de amostras pressionando os dois botões (vermelho e verde claro) até o completo carregamento;
 
-Foto CI2
-
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ci2.jpg)
+ 
 * Abrir o programa que está na área de trabalho (MagIC Net);
 * Clicar na primeira aba lateral esquerda que possui o desenho do espetro e Selecionar o método “Novo método ânions Vanessa”
 
-Foto CI3
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ci3.jpg) 
 
 * Abaixar a alavanca dos Tygon 
  
-Foto CI4
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ci4.jpg) 
 
 * Clicar em iniciar equilíbrio e deixar o equipamento equilibrar por 10 min. 
 * Em seguida parar o equilíbrio e retirar o gás do sistema com o auxílio da seringa, que está acoplado no equipamento. Abrir a válvula e prender a seringa com a chave, aguardar e retirar um volume de 6 mL de eluente e em seguida fechar a válvula e remover a seringa (Descartar o eluente e voltar a conectar a seringa novamente).
@@ -88,7 +88,7 @@ Foto CI4
 * Atentar-se que ocorra o gotejamento dos dois canais para o descarte.
 * Se necessário fazer os ajustes dos tygon até que estejam gotejando.
 
-Foto CI5 
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ci5.jpg) 
 
 * Atentar-se se possui eluente e solução supressora suficiente para as análises.
 * Verificar a pressão (em torno de 7,0 Mpa) e condutividade (em torno de 15 µs/cm) estão constantes.
@@ -102,18 +102,18 @@ Foto CI5
 * Preencher as demais amostras e selecionar o método “Novo método ânions Vanessa”. Atentar-se para o preenchimento e a posição das amostras.
 * Preencher conforme a imagem: Método (método que vai ser utilizado), Identificação (Nome da amostra), Sample type (colocar Sample), Position (Posição que está essa amostra), Injeção (colocar 1), Status (mostra está sendo realizada ou se já está finalizada), Volume (colocar 20), Dilution (colocar 1) e Sample amount (colocar 1).
 
-Foto CI6 
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ci6.jpg) 
 
 * Todas os vials deverão estar tampados com papel alumínio.
 * Abaixar as outras alavancas dos Tygon.
 
-Foto CI7
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ci7.jpg) 
 
 * Clicar em “Start”. 
 * Atentar se ocorre o gotejamento de 4 canais enquanto ocorre a limpeza da seringa e a injeção das amostras.
 * Se necessário fazer os ajustes dos tygon até que estejam gotejando.
 
-Foto CI8
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ci8.jpg) 
 
 * Durante a realização das análises pelo IC, pode-se excluir, alterar e acrescentar outras análises. 
 * A cada 3 análises colocar um branco (água ultrapura) intercalando.
@@ -131,7 +131,7 @@ Foto CI8
 * Se for observado algum sinal nos resultados e não for quantificado, pode-se ir em propriedades e alterar a sensibilidade para 30/80 e a integração para 0,005 / 0,0005 / 1,0 e clicar em reprocessar.
 * Deve-se trocar o filtro do sistema de ultrafiltrarão após 200 analises.
 
-Foto CI9
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ci9.jpg) 
   
 * Utilizar pinça específica para manuseá-lo e deixar ele molhado com água ultrapura antes de fechar compartimento de acrílico em que ele fica.
 
