@@ -113,7 +113,7 @@ Neste procedimento, se estabelece a inclinação da curva padrão, sendo necess�
 - Calcular Σx (y-y0) e inserir a soma na célula (9).
 - Calcular a inclinação, calculando Σx (y-y0) / Σx2 célula (9) dividida por (8) e inserir o valor na célula G.
 
-             tabci1
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/tabci1.jpg)
 
 **Tabela 1.** Preparando a curva padrão para NO, NO2 e NOx
 
@@ -131,11 +131,11 @@ Após a inclinação para a curva padrão ter sido preparada, deverá calcular-s
 - Calcular o peso coletado em ng e inserir o valor na linha (12). Este valor é obtido tomando-se um produto da concentração da solução (11) e a quantidade abstrata (geralmente 8 mL) e um fator de 1000 (para converter de PPM para PPB). 
 - Em seguida, calcular a concentração na linha (13). Este valor é obtido multiplicando o coeficiente de conversão da concentração αNO2 pelo peso coletado (12) e dividindo pelo tempo de exposição (3). A 20 °C e 70% de umidade relativa αNO2 = 56. Para outros valores de temperatura e umidade relativa, consultar a seção seguinte para o cálculo de αNO2.
 
-                                   tabci2
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/tabci2.jpg)
  
 αNO2 = 56 e αNO = 60 quando Temperatura = 20ºC e Umidade Relativa = 70%. Para outras combinações de temperatura e umidade relativa, consulte a discussão fornecida na seção seguinte.
 
-                          tabci3
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/tabci3.jpg)                          
 
  **Tabela 2.** Cálculo dos dados de concentração para NOx, NO2 e NO.
 
@@ -147,33 +147,32 @@ Para uma combinação de temperatura e umidade relativa que não exista na Tabel
 PN = 17. 535 (pressão do vapor de água em mm Hg a 20 degC)
 PT = Pressão de vapor da água à temperatura ambiente [T] 
 
-     formulaci1
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/formilaci1.jpg) 
  
 (consultar a Tabela 3 para valores típicos)
 
-       formulaci2 
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/formilaci2.jpg) 
 
 ### 7.4.1	Exemplo de cálculo para αNO e αNO2
 - Calcular αNO e αNO2 a 9 ° C e 60% de umidade relativa.
 - Olhar para a Tabela 3 obervar αNO = 61 e αNO2 = 64.
 - Em seguida utilizar as fórmulas fornecidas anteriormente:
  
-formulaci3
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/formilaci3.jpg) 
  
-      tabci4
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/tabci4.jpg) 
 
 Tabela 3. αNO e αNO2 em função da temperatura e umidade relativa
  
-      tabci5
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/tabci5.jpg) 
 
 Tabela 3. αNO e αNO2 em função da temperatura e umidade relativa
  
-      tabci6
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/tabci6.jpg) 
 
 Tabela 4. Coeficientes de vapor de água em função da temperatura
  
-     tabci7
-
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/tabci7.jpg) 
 Tabela 4. Coeficientes de vapor de água em função da temperatura
 
 
