@@ -12,7 +12,7 @@ As amostragens de material particulado (PM) utilizam equipamentos como Minivol o
 - Filtros PTFE de 47 mm, marca Whatman Inc, USA;
 - Termo higrômetro.
 
-          balança1
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/balança1.jpg)
 
 **Figura 1.**  Microbalança MSE6.6S equipado com um ventilador ionizante modelo Stat-Fan YIB01-0UR (Sartorius, Alemanha).
 
@@ -25,7 +25,8 @@ As amostragens de material particulado (PM) utilizam equipamentos como Minivol o
 (3). Tanto na etapa anterior a amostragem quanto posterior, os filtros serão armazenados em um dessecador contendo sílica gel, afim de controlar a umidade.
 
 (4). Após a condição de equilíbrio, os filtros são pesados na modelo de microbalança MSE6.6S (Sartorius, Alemanha), com uma resolução de 0,001 mg, equipado com um ventilador ionizante modelo Stat-Fan YIB01-0UR (Sartorius, Alemanha), vide figura 2. 
-                           balança2
+
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/balança2.jpg)
 
 **Figura 2.** Compartimento onde o filtro deve ser pesado na microbalança.
 
