@@ -49,7 +49,7 @@
 * Adicionar os reagentes previamente pesados (cuidado para não deixar depositado sobre as laterais do frasco) e retirar por mais 10 minutos o gás da solução.
 * Acoplar o frasco do eluente e da solução supressora ao IC;
 
-# 4. Calibração do Cromatógrafo para análise de O3
+# 4. Calibração do Cromatógrafo para análise de SO2
 * Analisar em triplicata cada concentração e rodar uma amostra em branco (água) a cada 3 amostras.
 * Solução Padrão: Retirar 2,5 mL do Padrão de Nitrito e 2,5 mL do Padrão de multi ânions (ambos possuem concentração de 1000 µg/ L) e colocar no balão de 250 mL.
 * Completar com água ultrapura até volume de 250 mL.
