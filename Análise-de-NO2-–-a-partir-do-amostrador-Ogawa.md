@@ -112,11 +112,14 @@ Neste procedimento, se estabelece a inclinação da curva padrão, sendo necess�
 - A próxima linha representa o produto entre a concentração e a absorbância. Preencher os valores de x (y – y0).
 - Calcular Σx (y-y0) e inserir a soma na célula (9).
 - Calcular a inclinação, calculando Σx (y-y0) / Σx2 célula (9) dividida por (8) e inserir o valor na célula G.
-Tabela 1: Preparando a curva padrão para NO, NO2 e NOx
+
+             tabci1
+
+**Tabela 1.** Preparando a curva padrão para NO, NO2 e NOx
 
 ## 7.2	Cálculo dos dados de concentração
 Após a inclinação para a curva padrão ter sido preparada, deverá calcular-se a concentração. Será necessário um espectrômetro ou a um colorímetro e medirá a absorbância da amostra coletada. Os seguintes passos são:
-- Consultar a Tabela 2 na página seguinte. No qual, cada cálculo deve ser repetido várias vezes, dependendo das amostras que possuir.
+- Consultar a Tabela 2 a seguir. No qual, cada cálculo deve ser repetido várias vezes, dependendo das amostras que possuir.
 - Digitar o local (termo descritivo) para cada lugar.
 - Digitar o tempo de exposição associado a cada local. Inserir os valores na linha (3).
 
@@ -127,9 +130,14 @@ Após a inclinação para a curva padrão ter sido preparada, deverá calcular-s
 - Calcular a concentração da solução na linha (11). Isso é feito tomando a absorbância na linha (10) e dividindo-a por G - a inclinação da curva padrão. Notar que G foi calculado anteriormente usando a Tabela 1.
 - Calcular o peso coletado em ng e inserir o valor na linha (12). Este valor é obtido tomando-se um produto da concentração da solução (11) e a quantidade abstrata (geralmente 8 mL) e um fator de 1000 (para converter de PPM para PPB). 
 - Em seguida, calcular a concentração na linha (13). Este valor é obtido multiplicando o coeficiente de conversão da concentração αNO2 pelo peso coletado (12) e dividindo pelo tempo de exposição (3). A 20 °C e 70% de umidade relativa αNO2 = 56. Para outros valores de temperatura e umidade relativa, consultar a seção seguinte para o cálculo de αNO2.
+
+                                   tabci2
  
 αNO2 = 56 e αNO = 60 quando Temperatura = 20ºC e Umidade Relativa = 70%. Para outras combinações de temperatura e umidade relativa, consulte a discussão fornecida na seção seguinte.
- Tabela 2: Cálculo dos dados de concentração para NOx, NO2 e NO
+
+                          tabci3
+
+ **Tabela 2.** Cálculo dos dados de concentração para NOx, NO2 e NO.
 
 ## 7.4	Cálculo dos Coeficientes de Conversão de Concentração para NO e NO2
 Valores típicos de αNO e αNO2 são fornecidos na Tabela 3.
@@ -139,22 +147,33 @@ Para uma combinação de temperatura e umidade relativa que não exista na Tabel
 PN = 17. 535 (pressão do vapor de água em mm Hg a 20 degC)
 PT = Pressão de vapor da água à temperatura ambiente [T] 
 
+     formulaci1
  
 (consultar a Tabela 3 para valores típicos)
- 
+
+       formulaci2 
 
 ### 7.4.1	Exemplo de cálculo para αNO e αNO2
 - Calcular αNO e αNO2 a 9 ° C e 60% de umidade relativa.
 - Olhar para a Tabela 3 obervar αNO = 61 e αNO2 = 64.
 - Em seguida utilizar as fórmulas fornecidas anteriormente:
  
+formulaci3
  
-Tabela 3: αNO e αNO2 em função da temperatura e umidade relativa
+      tabci4
+
+Tabela 3. αNO e αNO2 em função da temperatura e umidade relativa
  
-Tabela 3: αNO e αNO2 em função da temperatura e umidade relativa
+      tabci5
+
+Tabela 3. αNO e αNO2 em função da temperatura e umidade relativa
  
-Tabela 4: Coeficientes de vapor de água em função da temperatura
+      tabci6
+
+Tabela 4. Coeficientes de vapor de água em função da temperatura
  
-Tabela 4: Coeficientes de vapor de água em função da temperatura
+     tabci7
+
+Tabela 4. Coeficientes de vapor de água em função da temperatura
 
 
