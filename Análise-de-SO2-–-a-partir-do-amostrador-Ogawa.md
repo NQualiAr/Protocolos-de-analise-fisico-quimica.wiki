@@ -66,18 +66,18 @@
 * Preencher as demais amostras e eleger o método “Novo método ânions Vanessa”, atentar-se para o preenchimento e a posição das amostras.
 * Preencher conforme imagem: Método (método que vai ser utilizado), Identificação (Nome da amostra), Sample type (colocar Sample), Position (Posição que está essa amostra), Injeção (colocar 1), Status (amostra está sendo realizada ou se já está finalizada), Volume (colocar 20), Dilution (colocar 1) e Sample amount (colocar 1).
 
-Foto CI6
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ci6.jpg) 
 
 * Todos os vials deverão estar tampados com papel alumínio.
 * Abaixar as outras alavancas dos Tygon.
 
-Foto CI7
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ci7.jpg)
 
 * Clicar em “Start”. 
 * Atentar se ocorre o gotejamento de 4 canais enquanto ocorre a limpeza da seringa e a injeção das amostras.
 * Se necessário fazer os ajustes dos tygon até que estejam gotejando.
 
-Foto CI8
+![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/ci8.jpg) 
 
 * Durante a realização das análises pelo IC, pode-se excluir, alterar e acrescentar outras análises. 
 * A cada 3 análises colocar um branco (água ultrapura) intercalando.
