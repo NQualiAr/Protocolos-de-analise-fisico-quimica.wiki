@@ -25,7 +25,7 @@
 * Papel alumínio
 * Seringa 5 mL sem agulha
 
-2. Lavagem da vidraria antes e depois da análise
+# 2. Lavagem da vidraria antes e depois da análise
 * Preparar solução de Extran 2%.
 * Enxaguar inicialmente as vidrarias com água ultrapura por 2x.
 * Adicionar uma pequena quantidade do Extran diluído e esfregar as vidrarias com esfregão próprio para as vidrarias do OGAWA (que fica separado na caixa).
