@@ -1,6 +1,7 @@
 #1 - Considerações Gerais
 
 Afim de adequar o condicionamento dos filtros de quartzo de 47 mm para amostragem de material particulado PM2.5 e PM10 coletados em ambientes _indoor_ e _outdoor_ utilizam equipamentos como Minivol ou N-FRM ARA foi criado o protocolo no wiki. Esses filtros de quartzo são utilizados pata quantificação de carbono orgânico e elementar através de análises no equipamento de _thermal/optical reflectance_ (TOR) e _thermal/optical transmission_ (TOT).
+Como material auxiliar, o wiki **Pesagem e condicionamento de filtros PTFE para determinação de concentração de PM2.5 e PM10** disponível em [HERE](https://github.com/NQualiAr/Protocolos-de-analise-fisico-quimica/wiki/Pesagem-e-condicionamento-de-filtros-PTFE-para-determina%C3%A7%C3%A3o-de-concentra%C3%A7%C3%A3o-de-PM2.5-e-PM10) também pode ser útil.
 
 # Materiais e equipamentos necessários
 
@@ -39,4 +40,5 @@ Afim de adequar o condicionamento dos filtros de quartzo de 47 mm para amostrage
 
 #4 - Referências
 
- U.S. EPA
+CHOW, J. WATSON, J. Book Guideline On Speciated Particulate Monitoring. 1998.
+ 
