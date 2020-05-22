@@ -39,6 +39,7 @@
 3) ligar o computador
 4) ligar o espectrômetro
 5) aguardar 30 min para que a temperatura interna chegue a -180⁰C
+6) Se a análise for realizada em atmosfera de vácuo (apenas para amostras em filtro), a bomba de vácuo poderá ser ligada nesse momento. 
 
 # 2.2	Acionar o software do EDX
 
@@ -47,9 +48,36 @@
 3) na tela “start-up status”, acionar “ON”
 4) esperar 15 min para estabilizar o equipamento.
 5) a seguir, na nova tela “start-up status”, acionar “ON”
-OBS: O EDX estará pronto para ser usado após 30 min, tempo necessário para a estabilização do tubo de raios X. 
+OBS: O EDX estará pronto para ser usado após 30 min, tempo necessário para a estabilização do tubo de raios X.
 
-# 2.3	Desligando o equipamento
+# 2.3 Procedimento de análise
+
+## 2.3.1 Checando a calibração do equipamento
+
+1) Deve-se checar a calibração do equipamento com um padrão de alumínio, que fica guardado juntamente aos demais acessórios do equipamento. OBS: Manuseá-lo com todo o cuidado para que sua superfície não seja tocada, em hipótese alguma.
+2) Abrir a tampa do EDX através do botão de abertura no painel externo e posicionar o padrão no local indicado.
+3) Proceder uma análise simples desse padrão selecionando o grupo analítico "Easy", no software.
+4) No resultado dessa análise o valor final de Alumínio deve ser maior do que 75% e deve haver alguma detecção de Cobre e Estanho para se considerar que a calibração do equipamento está em dia. Caso não seja obtido esse resultado, deve-se proceder a calibração do equipamento. 
+5) Importante: esse procedimento de checagem da calibração deve ser realizado toda vez que o equipamento for ligado para realizar alguma análise.
+
+## 2.3.2 Análise da amostra (em filtro de teflon)
+
+1) Com o auxílio de uma pinça, posicionar o filtro de teflon, com a superfície voltada para baixo, no suporte metálico que fica junto aos demais acessórios do equipamento. 
+2) A análise de um conjunto de amostras sempre deve começar pela amostra tipo "Branco".
+3) Na aba "Analisys" da janela do software, criar um grupo analítico a ser utilizado.
+4) Selecionar as condições de medição: amostra em **filtro**; somente para filtros, a análise deve ser realizada em atmosfera de **vácuo**. 
+5) Selecionar os canais de elementos para que o equipamento faça a varredura: **Na - Sc e Ti - U**.
+6) Salvar as alterações realizadas.
+7) Em "Analisys", selecionar o grupo analítico criado e nomear a amostra.
+8) Conferir se está correta a posição da amostra no interior da câmara do equipamento. 
+9) Clicar em "Iniciar", para dar início à análise.
+10) Ao final da análise de uma amostra, o equipamento abrirá a tampa automaticamente, quando a pressão no interior no equipamento voltar à atmosférica.
+11) Proceder à troca da amostra em filtro no suporte metálico e realizar uma rápida limpeza do local onde a amostra foi posicionada no equipamento, utilizando um papel embebido em álcool etílico.
+12) Na aba "Conditions" do software, selecionar o grupo analítico criado. Em "Informações de análise", selecionar a opção "Branco". Dessa forma, toda análise subsequente que for realizada utilizando esse grupo analítico, terá os valores do branco descontados automaticamente dos valores obtidos para cada amostra analisada. 
+
+OBS: O tempo de análise para cada canal de elementos deve ser o mesmo utilizado na calibração do equipamento.
+
+# 2.4	Desligando o equipamento
 
 1) retirar a amostra do EDX 
 2) fechar a tampa do EDX
