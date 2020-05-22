@@ -6,7 +6,6 @@ Como material auxiliar, o wiki **Pesagem e condicionamento de filtros PTFE para 
 # Materiais e equipamentos necessários
 
 - Mufla;
-- Cadinho;
 - Pinça para cadinho;
 - Filtro de quartzo (folha ou 47mm de diâmetro);
 - Dessecador;
@@ -17,12 +16,13 @@ Como material auxiliar, o wiki **Pesagem e condicionamento de filtros PTFE para 
 - Isopor;
 - Gelo espuma para transporte;
 - Micro-balança de alta precisão;
+- Papel alumínio;
 
 # Procedimento
 
 (1) Os filtros de fibra de quartzo são normalmente comprados em "folha", sendo necessário serem cortados no diâmetro de 47 mm, respectivamente o diâmetro do suporte dos equipamentos de coleta do TAS Minivol quanto no ARA N-FRM;
 
-(2) Como os filtros de fibra de quartzo absorvem vapores orgânicos ao longo do tempo é realizada uma etapa de queima para  eliminar possíveis carbonos orgânicos presentes, logo, os filtros são aquecidos em mufla por 3 horas à 900 °C. Ressalta-se a importância do EPI e também do manuseio com o cadinho e a pinça;
+(2) Como os filtros de fibra de quartzo absorvem vapores orgânicos ao longo do tempo é realizada uma etapa de queima para  eliminar possíveis carbonos orgânicos presentes, logo, os filtros são envolvidos em papel alumínio e aquecidos em mufla por 3 horas à 900 °C. Ressalta-se a importância do EPI e também do manuseio com pinça;
 
 (3) Após a etapa de queima, os filtros devem ser colocados em placas de petri separadamente uns dos outros, depois no dessecador por 24 horas em temperatura de 20 a 30°C +-2°C e umidade relativa de 30 a 40% +-5% e posteriormente pesados;
 
@@ -32,7 +32,9 @@ Como material auxiliar, o wiki **Pesagem e condicionamento de filtros PTFE para 
 
 (6) Após a amostragem, os filtros devem ser condicionados conforme a etapa (3),posteriormente pesados e conservados em freezer até o momento da análise no equipamento, seja ele o TOR ou TOT;
 
-(7) Sempre que os filtros forem levados ao freezer devem obedecer as etapas de condicionamento antes da utilização, seja ela para amostragem ou análise.
+(7) Sempre que os filtros forem levados ao freezer devem obedecer as etapas de condicionamento antes da utilização, seja ela para amostragem ou análise;
+
+(8) Um filtro branco deve ser utilizado para cada mês de análise.
 
 # 3 - Cuidados e passos importantes durante o procedimento
 
