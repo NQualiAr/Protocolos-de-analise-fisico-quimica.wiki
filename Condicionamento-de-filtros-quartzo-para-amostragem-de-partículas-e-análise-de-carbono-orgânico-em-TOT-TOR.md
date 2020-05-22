@@ -36,7 +36,10 @@ Como material auxiliar, o wiki **Pesagem e condicionamento de filtros PTFE para 
 
 (8) Um filtro branco deve ser utilizado para cada mês de análise.
 
-# 3 - Cuidados e passos importantes durante o procedimento
+#3 - Cuidados e passos importantes durante o procedimento
+
+
+
 
 
 
