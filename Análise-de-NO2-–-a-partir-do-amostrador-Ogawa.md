@@ -50,7 +50,7 @@ Diluir a solução-mãe padrão de nitrito em 100 partes de água. Em seguida, d
 INSERIR FIGURA 1
 INSERIR FIGURA 2 e 3
 
-## 5.2	_Curva de Calibração_
+## 5.2	_Preparo da Curva de Calibração com Solução Padrão_
 - Adicionar 8 mL de cada uma das soluções padrões de nitrito previamente preparadas (contendo de 0 - 1,0 µg de nitrito/mL) a 2 mL de reagente de produção de cor e agitar imediatamente.
 - A solução padrão deve ser resfriada, tal como amostras, antes de adicionar reagente de cor.
 
@@ -63,62 +63,58 @@ OBS: A preparação da curva de calibração deve ser executada juntamente com a
 - Procedimentos que ajudam a garantir resultados precisos de análise incluem: (a) telas e filtro devem ser adicionadas a frascos que já contenham uma solução, nunca em um frasco seco; (b) os frascos devem ser agitados imediatamente após a adição de reagente de cor; (c) o resfriamento deve ser feito de acordo com o protocolo.
 
 # 6.	Processamento dos dados obtidos
-Para fazer o cálculo deve-se proceder o preparo da Curva Padrão e os cálculos dos dados de concentração.
-## 6.1	Preparo da Curva Padrão
-Neste procedimento, se estabelece a inclinação da curva padrão, sendo necessário um espectrômetro ou um colorímetro para realizar a medição da absorbância de 6 amostras padrão.
-- Consultar a Tabela 1 para a sua realização. As duas primeiras colunas referem-se a valores relacionados à concentração da solução padrão de NO2. As próximas três colunas referem-se a valores relacionados à absorbância. A última coluna refere-se ao cálculo da inclinação da curva padrão. Começar no canto superior esquerdo e continuar preenchendo os valores nas diferentes células. Essas células que foram "acinzentadas" não requerem um valor numérico. Quando for digitado um valor na célula inferior direita, o procedimento de computação estará completado. 
-- Certificar-se do acesso a seis amostras padrão e que as amostras padrão são de 0, 0,1, 0,2, 0,4, 0,6 e 0,8 µg / mL de soluções de NO2.
-- A primeira coluna requer a concentração da amostra padrão (x). Digitar os valores se eles não existirem na tabela. 
-- A segunda coluna requer o cálculo de x2. Digitar os valores se eles não existirem na tabela.
-- Calcular Σx2 (soma de x2) e inserir o valor na célula (8).
-- Usar o colorímetro ou espectrômetro para medir a absorbância (y) de cada amostra. Digitar os valores correspondentes na célula (2) a (7).
-- A célula (2) representa a absorbância em branco y0 (isto é, absorbância quando a concentração é de 0,0 µg / ml). Usando este valor, calcular (y - y0) e insirir a absorbância líquida A para as várias amostras padrão.
-- A próxima linha representa o produto entre a concentração e a absorbância. Preencher os valores de x (y – y0).
-- Calcular Σx (y-y0) e inserir a soma na célula (9).
-- Calcular a inclinação, calculando Σx (y-y0) / Σx2 célula (9) dividida por (8) e inserir o valor na célula G.
+Para fazer o cálculo das concentrações de NOx deve-se determinar os parâmetros da curva de calibração padrão.
+## 6.1	_Estabelecendo a Curva-Padrão_
+A curva-padrão é estabelecida a partir da inclinação e intercepto da reta obtida pela medição da absorbância das seis amostras padrão (item 5.2). O usuário deverá seguir as orientações na ordem abaixo:
+- (1) Consultar a Tabela 1 para a sua realização. As duas primeiras colunas referem-se a valores relacionados à concentração da solução padrão de NO2. As próximas três colunas referem-se a valores relacionados à absorbância. A última coluna refere-se ao cálculo da inclinação da curva padrão. Começar no canto superior esquerdo e continuar preenchendo os valores nas diferentes células. Essas células "acinzentadas" não requerem um valor numérico. Quando for digitado um valor na célula inferior direita, o procedimento de computação estará completado. 
+- (2) Certificar-se do acesso a seis amostras padrão e que as amostras padrão são de 0, 0,1, 0,2, 0,4, 0,6 e 0,8 µg/mL de soluções de NO2.
+- (3) A primeira coluna requer a concentração da amostra padrão (x). Digitar os valores se eles não existirem na Tabela 1. 
+- (4) A segunda coluna requer o cálculo de x2. Digitar os valores se eles não existirem na Tabela 1.
+- (5) Calcular Σx2 (soma de x2) e inserir o valor na célula (8).
+- (6) Medir a absorbância (y) de cada amostra por meio de um espectrômetro ou colorímetro. Digitar os valores correspondentes nas células (2) a (7).
+- (7) A célula (2) representa a absorbância em branco y0 (isto é, absorbância quando a concentração é de 0,0 µg/ml). Usando este valor, calcular (y - y0) e inserir a absorbância líquida A para as amostras padrão.
+- (8) Preencher os valores de x (y – y0).
+- (9) Calcular Σx (y-y0) e inserir a soma na célula (9).
+- (10) Calcular a inclinação da reta, calculando Σx (y-y0)/Σx2, célula (9) dividida por (8), e inserir o valor na célula G.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/tabci1.jpg)
 
-**Tabela 1.** Preparando a curva padrão para NO, NO2 e NOx
+**Tabela 1.** Ajuste da curva padrão de calibração para NO, NO2 e NOx
 
-## 7.2	Cálculo dos dados de concentração
-Após a inclinação para a curva padrão ter sido preparada, deverá calcular-se a concentração. Será necessário um espectrômetro ou a um colorímetro e medirá a absorbância da amostra coletada. Os seguintes passos são:
-- Consultar a Tabela 2 a seguir. No qual, cada cálculo deve ser repetido várias vezes, dependendo das amostras que possuir.
-- Digitar o local (termo descritivo) para cada lugar.
-- Digitar o tempo de exposição associado a cada local. Inserir os valores na linha (3).
-
-## 7.3	Cálculo NO2
-- Usar o espectrômetro ou colorímetro e medir a absorbância da amostra associada a cada local. Digitar os valores na linha (9).
-- Medir a absorbância associada a uma amostra em branco (0 µg / ml). Introduzir os valores na linha (2).
-- Calcular a absorbância para cada amostra. Inserir os valores na linha (10) tomando a diferença entre as linhas (9) e (2).
+## 6.2	_Cálculo da Concentração_
+Após a determinação da inclinação para a curva padrão, deverá calcular-se a concentração. 
+- Consultar a Tabela 2 abaixo. 
+- Digitar o local (opcional) para cada lugar.
+- Digitar o tempo de exposição associado a cada local (obrigatório). Inserir os valores na linha (3).
+- Digitar os valores de absorbância da amostra associada a cada local na linha (9).
+- Digitar a absorbância associada a uma amostra em branco (0 µg/ml) na linha (2).
+- Inserir os valores liquidos da absorbância na linha (10), tomando a diferença entre as linhas (9) e (2).
 - Calcular a concentração da solução na linha (11). Isso é feito tomando a absorbância na linha (10) e dividindo-a por G - a inclinação da curva padrão. Notar que G foi calculado anteriormente usando a Tabela 1.
 - Calcular o peso coletado em ng e inserir o valor na linha (12). Este valor é obtido tomando-se um produto da concentração da solução (11) e a quantidade abstrata (geralmente 8 mL) e um fator de 1000 (para converter de PPM para PPB). 
 - Em seguida, calcular a concentração na linha (13). Este valor é obtido multiplicando o coeficiente de conversão da concentração αNO2 pelo peso coletado (12) e dividindo pelo tempo de exposição (3). A 20 °C e 70% de umidade relativa αNO2 = 56. Para outros valores de temperatura e umidade relativa, consultar a seção seguinte para o cálculo de αNO2.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/tabci2.jpg)
  
-αNO2 = 56 e αNO = 60 quando Temperatura = 20ºC e Umidade Relativa = 70%. Para outras combinações de temperatura e umidade relativa, consulte a discussão fornecida na seção seguinte.
+αNO2 = 56 e αNO = 60 quando Temperatura = 20ºC e Umidade Relativa = 70%. Para outras combinações de temperatura e umidade relativa, consulte a discussão na seção seguinte.
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/tabci3.jpg)                          
 
  **Tabela 2.** Cálculo dos dados de concentração para NOx, NO2 e NO.
 
-## 7.4	Cálculo dos Coeficientes de Conversão de Concentração para NO e NO2
+## 6.3	Cálculo dos Coeficientes de Conversão de Concentração para NO e NO2
 Valores típicos de αNO e αNO2 são fornecidos na Tabela 3.
 Para uma combinação de temperatura e umidade relativa que não exista na Tabela 3, pode-se calcular αNO e αNO2 usando as seguintes fórmulas:
-[T] = Temperatura ambiente em graus centígrados
-[RH] = Humidade relativa %
-PN = 17. 535 (pressão do vapor de água em mm Hg a 20 degC)
-PT = Pressão de vapor da água à temperatura ambiente [T] 
+- [T] = Temperatura ambiente em graus centígrados
+- [RH] = Humidade relativa %
+- PN = 17.535 (pressão do vapor de água em mm Hg a 20ºC)
+- PT = Pressão de vapor da água à temperatura ambiente [T] 
 
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/formilaci1.jpg) 
- 
-(consultar a Tabela 3 para valores típicos)
-
+ (consultar a Tabela 3 para valores típicos)
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/formilaci2.jpg) 
 
-### 7.4.1	Exemplo de cálculo para αNO e αNO2
-- Calcular αNO e αNO2 a 9 ° C e 60% de umidade relativa.
+### 6.3.1. Exemplo de cálculo para αNO e αNO2
+- Calcular αNO e αNO2 a 9°C e 60% de umidade relativa.
 - Olhar para a Tabela 3 obervar αNO = 61 e αNO2 = 64.
 - Em seguida utilizar as fórmulas fornecidas anteriormente:
  
@@ -139,7 +135,7 @@ Tabela 4. Coeficientes de vapor de água em função da temperatura
 ![](http://www.qualidadedoar.ufes.br/sites/nqualiar.ufes.br/files/imagem/tabci7.jpg) 
 Tabela 4. Coeficientes de vapor de água em função da temperatura
 
-# 3.	Lavagem da vidraria
+# 7. Lavagem de Materiais
 Toda a vidraria utilizada deve ser lavada posteriormente com solução de detergente do tipo Extran® MA 02 Neutro, em regime de molho. Após 48h de molho, a vidraria deve ser enxaguada com água corrente e, em seguida, com água deionizada. Após lavagem, a vidraria deverá ser mantida em recipiente ou espaço fechado, sem circulação de ar. 
 
 ## 8. Referências
