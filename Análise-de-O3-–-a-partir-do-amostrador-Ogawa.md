@@ -1,5 +1,5 @@
 # 1. Introdução
-A determinação da concentração de ozônio (O3) com amostradores passivos Ogawa®, deve ser realizada em até 30 dias após a exposição dos amostradores. O principio do método baseia-se na oxidação do nitrito a nitrato por ação do ozônio. O método analítico é baseado na extração do analito com água ultra-pura e a determinação da concentração por cromatografia ionica (IC).
+A determinação da concentração de ozônio (O3) com amostradores passivos Ogawa® deve ser realizada em até 30 dias após a exposição dos amostradores. O principio do método baseia-se na oxidação do nitrito a nitrato por ação do ozônio. O método analítico é baseado na extração do analito com água ultra-pura e a determinação da concentração por cromatografia ionica (IC).
 
 # 2. Materiais e Reagentes
 * Balões volumétricos (1000, 2000 mL) 
