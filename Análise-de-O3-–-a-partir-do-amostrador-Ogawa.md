@@ -1,5 +1,5 @@
 # 1. Introdução
-A determinação da concentração de ozônio (O3) com amostradores passivos Ogawa®, deve ser realizada em até 30 dias após a exposição dos amostradores. O principio do método baseia-se na oxidação do nitrito a nitrato por ação do ozônio. O método analítico é baseado na extração do analito com água ultra-pura e a determinação da concentração por cromatografia ionica.
+A determinação da concentração de ozônio (O3) com amostradores passivos Ogawa®, deve ser realizada em até 30 dias após a exposição dos amostradores. O principio do método baseia-se na oxidação do nitrito a nitrato por ação do ozônio. O método analítico é baseado na extração do analito com água ultra-pura e a determinação da concentração por cromatografia ionica (IC).
 
 # 2. Materiais e Reagentes
 * Balões volumétricos (1000, 2000 mL) 
@@ -23,7 +23,8 @@ Antes do processo de extração, todos os vials e tampas a serem utilizados, mes
 - (1) Colocar os filtros a serem extraídos num vial;
 - (2) Pipetar 5 mL de água ultra-pura, adicionar aos vials e tampar. OBS: todos os filtros devem estar submersos em água;
 - (3) Colocar os vials em banho ultrassônico. O nível de água na cuba do banho ultrassônico deve estar legiramente acima do nível da solução nos vials, sem que esses fiquem flutuando na cuba;
-- (4) Sonicar os vials por 5 min, rotacionar o rack 90º e repetir o processo 2 vezes por um tempo total de 15 min de ultrasom.
+- (4) Sonicar os vials por 5 min, rotacionar o rack 90º e repetir o processo 2 vezes por um tempo total de 15 min de ultrasom;
+- (5) Reservar as soluções nos vials para análise por IC.
 
 # 4. Preparo de Soluções para Análise no IC
 ## 4.1 _Solução Supressora de Ânions_
