@@ -1,17 +1,9 @@
-# Introdução
+# 1. Introdução
+A análise de SO2 por amostragem passiva com amostradores Ogawa se baseiam na extração do SO2 em água, conversão do SO2 em SO4 e análise por cromatografia iônica (IC). As análises devem ser realizadas em até 21 dias após a exposição.
 
-# Sumário
-1. Materiais, reagentes, vidraria e equipamentos utilizados
-2. Lavagem da vidraria antes e depois da análise
-3. Preparo das soluções a serem utilizadas
-3.1 Solução supressora de ânions
-3.2 Solução de eluição (eluente)
-4. Calibração do Cromatógrafo para análise de SO2
-5. Como proceder a análise da amostra - a partir do amostrador Ogawa
-
-# 1. Materiais, reagentes, vidraria, equipamentos utilizados
-* Balões de vidro com volume de 1 e 2 L. 
-* Pipetas volumétricas ou pipetadores automáticos
+# 2. Materiais e Reagentes
+* Balões volumétricos de 1000 mL e 2000 mL. 
+* Pipetas volumétricas ou automáticas (10-100 uL, 1 mL, 5 mL)
 * H2SO4 concentrado (grau de pureza para Cromatografia)
 * Na2CO3 (grau de pureza para Cromatografia)
 * NaHCO3 (grau de pureza para Cromatografia)
@@ -25,31 +17,37 @@
 * Papel alumínio
 * Seringa 5 mL sem agulha
 
-# 2. Lavagem da vidraria antes e depois da análise
-* Preparar solução de Extran 2%.
-* Enxaguar inicialmente as vidrarias com água ultrapura por 2x.
-* Adicionar uma pequena quantidade do Extran diluído e esfregar as vidrarias com esfregão próprio para as vidrarias do OGAWA (que fica separado na caixa).
-* Não esfregar as vidrarias com outro material de limpeza geral do laboratório.
-* Enxaguar as vidrarias até completa remoção da espuma. 
-* Colocar de molho as vidrarias por 3 dias em Extran diluído.
-* Realizar o enxague com água ultrapura até completa remoção da espuma (no mínimo 5 enxagues).
-* Colocar as vidrarias de molho em água ultrapura por mais 3 dias e cobrir com papel alumínio. 
-* Trocar essa água colocada anteriormente por uma nova (ultrapura) e deixar de molho até a sua utilização (sempre tapados).
-
-# 3. Preparo das soluções
-## 3.1 Solução supressora de ânions
+# 3. Preparo de Soluções
+## 3.1 _Solução Supressora de Ânions_
 * Adicionar 5mL de H2SO4 no frasco contendo 1 L de água ultrapura.
 
-## 3.2 Solução de eluição (eluente)
+## 3.2 Solução Eluente
 * Pesar com o auxílio de um pedaço de papel alumínio os reagentes:
 3,36 m mol de Na2CO3 (Pesar 711,9 mg)
 0,84 m mol de NaHCO3 (Pesar 141,12 mg)
-* Adicionar 2 L de água ultrapura e colocar sobre chapa de aquecimento e ajustar temperatura para 40°C, adicionar agitador magnético e ajustar para a posição 2 a velocidade de agitação (cuidado para não gerar vortex);
+* Adicionar 2 L de água ultrapura em um béquer e colocar sobre chapa de aquecimento e ajustar temperatura para 40°C, adicionar agitador magnético e ajustar para a posição 2 a velocidade de agitação (cuidado para não gerar vortex);
 * Acoplar a boca do frasco o removedor de gás e fazer a bombeação por 10 min.
 * Adicionar os reagentes previamente pesados (cuidado para não deixar depositado sobre as laterais do frasco) e retirar por mais 10 minutos o gás da solução.
 * Acoplar o frasco do eluente e da solução supressora ao IC;
 
-# 4. Calibração do Cromatógrafo para análise de SO2
+# 4. Extração dos Filtros
+
+Os filtros (Ogawa), após a exposição, devem ser passar por processo de extração do SO2, conforme passo-a-passo abaixo:
+- (1) Colocar os filtros de celulose e telas metalicas em um vial de 25 mL, contendo 8 mL de água ultra-pura e, imediatamente, agitar vigorosamente. Esse procedimento deve ser repetido a cada 5 min pelos próximos 30 min.
+- (2) Adicionar 0,2 mL de solução de H2O2 (1,75%) e agitar levemente por 10 min.
+- (3) Equilibrar a temperatura dos vials em temperatura ambiente por 20 min.
+- (4) Reservar a solução para análise por IC.
+
+# 5. Parâmetros de Análise por IC
+As analises por IC devem seguir os seguintes parâmetros:
+- Coluna de separação (tipo AS4A)
+- Taxa de fluxo de 1,7 ml/min
+- Faixa do detector: 30 μs, 10 μs, 1 μs
+- Eluente: 1,8 mM Na2CO3 + 1,7 mM NaHCO3
+- Regenerante: 0,25 N H2SO4
+- Loop de amostra: 100 μL
+
+# 6. Calibração do Cromatógrafo 
 * Analisar em triplicata cada concentração e rodar uma amostra em branco (água) a cada 3 amostras.
 * Solução Padrão: Retirar 2,5 mL do Padrão de Nitrito e 2,5 mL do Padrão de multi ânions (ambos possuem concentração de 1000 µg/ L) e colocar no balão de 250 mL.
 * Completar com água ultrapura até volume de 250 mL.
@@ -58,7 +56,7 @@
 * As amostras dos padrões deveram ser analisadas no mesmo método que as demais análises.
 * Para a finalização da calibração no programa pode-se pedir o auxílio do suporte técnico da Metrohm.
 
-# 5. Como proceder a análise da amostra - a partir do amostrador Ogawa
+# 7. Procedimentos de Análise
 * Os filtros impregnados para análise de SO2 deverão passar por procedimento de extração com 8 mL de água ultrapura.
 * Não é necessário fazer a filtragem das amostras, somente caso verifique-se a presença de material particulado nas mesmas.
 * O programa possui uma aba para análise de uma única amostra (Determination) e análise de muitas amostras (Determination series).
@@ -86,3 +84,14 @@
 * Ao final das análises fechar o programa e desligar o computador.
 * Desligar o equipamento e o injetor de amostras.
 * Nunca esquecer de soltar as alavancas dos tygon após desligar o equipamento.
+
+# 8. Lavagem da vidraria antes e depois da análise
+* Preparar solução de Extran 2%.
+* Enxaguar inicialmente as vidrarias com água ultrapura por 2x.
+* Adicionar uma pequena quantidade do Extran diluído e esfregar as vidrarias com esfregão próprio para as vidrarias do OGAWA (que fica separado na caixa).
+* Não esfregar as vidrarias com outro material de limpeza geral do laboratório.
+* Enxaguar as vidrarias até completa remoção da espuma. 
+* Colocar de molho as vidrarias por 3 dias em Extran diluído.
+* Realizar o enxague com água ultrapura até completa remoção da espuma (no mínimo 5 enxagues).
+* Colocar as vidrarias de molho em água ultrapura por mais 3 dias e cobrir com papel alumínio. 
+* Trocar essa água colocada anteriormente por uma nova (ultrapura) e deixar de molho até a sua utilização (sempre tapados).
