@@ -39,7 +39,16 @@ Antes do processo de extração, todos os vials e tampas a serem utilizados, mes
 * Adicionar os reagentes previamente pesados (cuidado para não deixar depositado sobre as laterais do frasco) e retirar por mais 10 minutos o gás da solução.
 * Acoplar o frasco do eluente e da solução supressora ao IC;
 
-# 5. Calibração do IC para Análise de O3
+# 5. Parâmetros de Análise por IC
+As analises por IC devem seguir os seguintes parâmetros:
+- Coluna de separação (tipo AS4A)
+- Taxa de fluxo de 1,7 ml/min
+- Faixa do detector: 30 μs, 10 μs, 1 μs
+- Eluente: 1,8 mM Na2CO3 + 1,7 mM NaHCO3
+- Regenerante: 0,25 N H2SO4
+- Loop de amostra: 100 μL
+
+# 6. Calibração do IC para Análise de O3
 * Analisar em triplicata cada concentração e rodar uma amostra em branco (água) a cada 3 amostras.
 * Solução Padrão: Retirar 2,5 mL do Padrão de Nitrito e 2,5 mL do Padrão de multi ânions (ambos possuem concentração de 1000 µg/ L) e colocar no balão de 250 mL.
 * Completar com água ultrapura até volume de 250 mL.
@@ -48,7 +57,7 @@ Antes do processo de extração, todos os vials e tampas a serem utilizados, mes
 * As amostras dos padrões deveram ser analisadas no mesmo método que as demais análises.
 * Para a finalização da calibração no programa pode-se pedir o auxílio do suporte técnico da Metrohm.
 
-# 6. Procedimentos para análise das amostras com os Ogawa
+# 7. Procedimentos para análise das amostras com os Ogawa
 * O programa no software do IC instalado no CPID possui uma aba para análise de uma única amostra (Determination) e análise de muitas amostras (Determination series).
 * Ir na aba de várias análises e preencher a primeira análise, que deverá ser a de limpeza do filtro. Preencher o nome com Limpeza de filtro e escolher o método de “Limpeza de filtro” e posicionar o béquer contendo água ultrapura na posição assinalada.
 * Preencher as demais amostras e eleger o método “Novo método ânions Vanessa”, atentar-se para o preenchimento e a posição das amostras.
@@ -76,7 +85,7 @@ Antes do processo de extração, todos os vials e tampas a serem utilizados, mes
 * Desligar o equipamento e o injetor de amostras.
 * Nunca esquecer de soltar as alavancas dos tygon após desligar o equipamento.
 
-# 7. Lavagem e Limpeza dos Materiais
+# 8. Lavagem e Limpeza dos Materiais
 * Preparar solução de Extran 2%.
 * Enxaguar inicialmente as vidrarias com água ultrapura por 2x.
 * Adicionar uma pequena quantidade do Extran diluído e esfregar as vidrarias com esfregão próprio para as vidrarias do OGAWA (que fica separado na caixa).
